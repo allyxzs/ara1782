@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 316" font-family="sans-serif">
+<rect width="880" height="316" fill="#171106"/>
+<text x="36" y="46" font-size="26" font-weight="800" fill="#fffbeb">ARA 1782 — Paralympic Sports Guide</text>
+<text x="36" y="96" font-size="16" fill="#d9c08a">Court · 7</text>
+<rect x="36" y="102" width="480" height="12" rx="6" fill="#ffffff22"/>
+<rect x="36" y="102" width="278.4" height="12" rx="6" fill="#fbbf24"/>
+<text x="532" y="114" font-size="16" font-weight="700" fill="#fbbf24">58%</text>
+<text x="36" y="140" font-size="16" fill="#d9c08a">Pool · 1</text>
+<rect x="36" y="146" width="480" height="12" rx="6" fill="#ffffff22"/>
+<rect x="36" y="146" width="38.4" height="12" rx="6" fill="#fbbf24"/>
+<text x="532" y="158" font-size="16" font-weight="700" fill="#fbbf24">8%</text>
+<text x="36" y="184" font-size="16" fill="#d9c08a">Track · 2</text>
+<rect x="36" y="190" width="480" height="12" rx="6" fill="#ffffff22"/>
+<rect x="36" y="190" width="81.6" height="12" rx="6" fill="#fbbf24"/>
+<text x="532" y="202" font-size="16" font-weight="700" fill="#fbbf24">17%</text>
+<text x="36" y="228" font-size="16" fill="#d9c08a">Snow · 1</text>
+<rect x="36" y="234" width="480" height="12" rx="6" fill="#ffffff22"/>
+<rect x="36" y="234" width="38.4" height="12" rx="6" fill="#fbbf24"/>
+<text x="532" y="246" font-size="16" font-weight="700" fill="#fbbf24">8%</text>
+<text x="36" y="272" font-size="16" fill="#d9c08a">Ice · 1</text>
+<rect x="36" y="278" width="480" height="12" rx="6" fill="#ffffff22"/>
+<rect x="36" y="278" width="38.4" height="12" rx="6" fill="#fbbf24"/>
+<text x="532" y="290" font-size="16" font-weight="700" fill="#fbbf24">8%</text>
+</svg>
